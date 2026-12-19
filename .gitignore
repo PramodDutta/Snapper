@@ -1,0 +1,35 @@
+.build/
+.swiftpm/
+.DS_Store
+dist/
+*.xcuserstate
+xcuserdata/
+DerivedData/
+*.xcresult/
+
+# Screenshots, private projects, and local QA evidence
+/Capture Test/
+*.snapper
+*.png
+*.jpeg
+*.jpg
+*.heic
+*.tiff
+*.webp
+*.mov
+*.mp4
+/QA */
+!docs/editor.png
+!docs/demo/evidence.png
+
+# Local signing credentials and configuration
+.env
+.env.*
+*.p12
+*.p8
+*.pem
+*.mobileprovision
+*.provisionprofile
+.codex/
+.agents/
+.aws/
